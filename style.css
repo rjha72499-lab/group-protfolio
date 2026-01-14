@@ -1,0 +1,291 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+}
+
+header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background-color: #334155;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 30px;
+}
+
+h2 {
+    color: #1e293b;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background-color: #2563eb;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* =============================== */
+/* MODERN PERSONAL PORTFOLIO STYLE */
+/* =============================== */
+
+body {
+    background: linear-gradient(120deg, #f1f5f9, #e2e8f0);
+}
+
+/* Header with glow effect */
+.profile-header {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f8fafc;
+    text-align: center;
+    padding: 50px 20px;
+    position: relative;
+}
+
+.profile-header::after {
+    content: "";
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+}
+
+/* Profile image */
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #38bdf8;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Main content card */
+section {
+    background: white;
+    max-width: 900px;
+    margin: 60px auto 40px;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* Section headings */
+section h2 {
+    font-size: 22px;
+    color: #0f172a;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #38bdf8;
+    margin-top: 6px;
+    border-radius: 2px;
+}
+
+/* Text styling */
+section p {
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+section ul {
+    padding-left: 20px;
+}
+
+section li {
+    margin-bottom: 10px;
+    color: #475569;
+}
+
+/* Links / buttons */
+section a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37,99,235,0.4);
+}
+
+/* =============================== */
+/* BEAUTIFUL PROFILE CARD SECTIONS */
+/* =============================== */
+
+.profile-section {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px 35px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+}
+
+.profile-section h2 {
+    margin-top: 0;
+    color: #0f172a;
+    position: relative;
+}
+
+.profile-section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #38bdf8, #2563eb);
+    margin-top: 8px;
+    border-radius: 2px;
+}
+
+.profile-section p,
+.profile-section li {
+    color: #475569;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Back button */
+.back-btn {
+    display: block;
+    text-align: center;
+    margin: 40px auto;
+    width: fit-content;
+    padding: 12px 24px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(37,99,235,0.4);
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+}
+/* =============================== */
+/* PERSONAL PORTFOLIO ONLY STYLES  */
+/* =============================== */
+
+.personal-portfolio {
+    background: linear-gradient(120deg, #f1f5f9, #e2e8f0);
+    padding-bottom: 50px;
+}
+
+.personal-portfolio .profile-header {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.personal-portfolio .profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.personal-portfolio .profile-section {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.personal-portfolio .profile-section h2 {
+    color: #0f172a;
+}
+
+.personal-portfolio .profile-section p,
+.personal-portfolio .profile-section li {
+    color: #475569;
+    line-height: 1.7;
+}
+
+.personal-portfolio .back-btn {
+    display: block;
+    width: fit-content;
+    margin: 40px auto;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
